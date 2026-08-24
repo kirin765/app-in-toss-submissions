@@ -71,12 +71,12 @@
 ## 4. 업로드·테스트·출시 순서
 
 1. 콘솔(<https://apps-in-toss.toss.im>) 접속(토스 비즈니스 회원) → 워크스페이스
-2. 앱 등록: 이름 미니 골프/Mini Golf, appName `mini-golf`, 유형 게임
+2. 앱 등록: 이름 미니 골프/Mini Golf, appName `mini-golf-putt` (기존 `mini-golf` 선점 — 2026-08-24 변경, §0 참조), 유형 게임
 3. 앱 정보: 위 1·2·3항 입력 → 임시 저장
-4. 버전 탭 → `mini-golf.ait` 업로드 → **'테스트하기' QR** → 토스 앱(만 19세+)에서
+4. 버전 탭 → `mini-golf-putt.ait` 업로드 → **'테스트하기' QR** → 토스 앱(만 19세+)에서
    테스트 1회 이상 → '검토 요청하기'(앱 정보 검토 1~2영업일, 버전 검토 최대 3영업일)
-5. 테스트 스킴: `intoss-private://mini-golf?_deploymentId=<id>` · 출시 후
-   `intoss://mini-golf`
+5. 테스트 스킴: `intoss-private://mini-golf-putt?_deploymentId=<id>` · 출시 후
+   `intoss://mini-golf-putt`
 6. 검토 통과 → 출시하기 (롤백 가능)
 
 ## 5. 검토 전 자체 점검 (게임)

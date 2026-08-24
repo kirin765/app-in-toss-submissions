@@ -1,0 +1,58 @@
+{
+  "source": "GRAC 자체등급분류 게임물 조회 (SelfRateGameStatistics.aspx) — 사용자 수동 조회, 2026-08-24",
+  "registered_name_hint": "happylife2080",
+  "records": {
+    "bee-shooter": {
+      "rateno": "GOOG-SG-260205-0233",
+      "gametitle": "Bee Shooter",
+      "rateddate": "2026-02-05",
+      "genre": "아케이드",
+      "registered_name": "happylife2080",
+      "self_rate_company": "구글 (GOOG 접두사)",
+      "givenrate": "전체이용가 (폼 미표시분 — Play 노출 전체이용가와 일치 확인 필요)",
+      "content_info": "없음"
+    },
+    "hold-seconds": {
+      "rateno": "GOOG-SG-251231-0500",
+      "gametitle": "Hold It!",
+      "rateddate": "2025-12-31 (번호 251231에서 확인; 폼 일자 미기재)",
+      "genre": "캐주얼 계열 (폼 미기재 — 콘솔 확인)",
+      "registered_name": "happylife2080",
+      "self_rate_company": "구글 (GOOG 접두사)",
+      "givenrate": "전체이용가 (Play 노출 전체이용가와 일치 확인 필요)",
+      "content_info": "없음"
+    },
+    "mini-golf": {
+      "rateno": "GOOG-SG-260116-0126",
+      "gametitle": "Mini Golf",
+      "rateddate": "2026-01-16 (번호 260116에서 확인; 폼 일자 미기재)",
+      "genre": "스포츠 계열 (폼 미기재 — 콘솔 확인)",
+      "registered_name": "happylife2080",
+      "self_rate_company": "구글 (GOOG 접두사)",
+      "givenrate": "전체이용가 (Play 노출 전체이용가와 일치 확인 필요)",
+      "content_info": "없음"
+    },
+    "spin-clock": {
+      "rateno": "GOOG-SG-260107-0546",
+      "gametitle": "Spin Clock",
+      "rateddate": "2026-01-07 (번호 260107에서 확인; 폼 일자 미기재)",
+      "genre": "캐주얼 계열 (폼 미기재 — 콘솔 확인)",
+      "registered_name": "happylife2080",
+      "self_rate_company": "구글 (GOOG 접두사)",
+      "givenrate": "전체이용가 (Play 노출 전체이용가와 일치 확인 필요)",
+      "content_info": "없음"
+    },
+    "water-check": {
+      "rateno": "GOOG-SG-260124-0254",
+      "gametitle": "Perfect Pour",
+      "rateddate": "2026-01-24 (번호 260124에서 확인; 폼 일자 미기재)",
+      "genre": "퍼즐 계열 (폼 미기재 — 콘솔 확인)",
+      "registered_name": "happylife2080",
+      "self_rate_company": "구글 (GOOG 접두사)",
+      "givenrate": "전체이용가 (Play 노출 전체이용가와 일치 확인 필요)",
+      "content_info": "없음"
+    },
+    "spin-dodge": null
+  },
+  "pending_note": "5종 기록 확정. spin-dodge만 미확정(Play 미출시 — 자체등급분류 불가, 정식 심의 경로)"
+}
